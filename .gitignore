@@ -43,3 +43,21 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase (recommended for paid projects)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Secrets & env
+.env
+
+# Signing / keystore (extra safety)
+*.jks
+*.keystore
+key.properties
+
+# IDE (optional but cleaner)
+.vscode/
+
+# Logs
+*.log
